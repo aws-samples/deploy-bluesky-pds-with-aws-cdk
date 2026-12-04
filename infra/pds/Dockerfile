@@ -1,4 +1,4 @@
-FROM ghcr.io/bluesky-social/pds:0.4.5065
+FROM ghcr.io/bluesky-social/pds:0.4.5069
 
 RUN apk add --update bash jq util-linux
 
